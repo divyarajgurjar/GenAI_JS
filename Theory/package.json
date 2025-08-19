@@ -1,0 +1,16 @@
+{
+  "name": "theory",
+  "version": "1.0.0",
+  "description": "A theory of GenAI Learnings",
+  "main": "prompt.js",
+  "type": "module",
+  "scripts": {
+    "test": "npm test"
+  },
+  "author": "Divya Raj Singh",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "openai": "^5.12.2"
+  }
+}
