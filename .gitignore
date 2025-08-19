@@ -10,3 +10,5 @@ __pycache__/
 # Ignore environment files
 .env
 
+#Removing Git Ignore
+.DS_Store
