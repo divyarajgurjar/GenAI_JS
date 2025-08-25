@@ -12,10 +12,13 @@ async function main() {
         {
             model: 'gpt-4.1-mini',
             messages: [
-                {
-                    role: 'user',
-                    content: "How are you?"
-                }
+                {role: 'user', content: "My name is Raj" },
+                {role: 'assistant', content: "Hello Raj! How can I assist you today?" },
+                {role: 'user', content: "What's my name??" },
+                {role: 'assistant', content: "Your name is Raj. How can I help you further?" },
+                {role: 'user', content: "Write on me." },
+                {role: 'assistant', content: `Sure, Raj! Could you please clarify what you mean by "Write on me"? Are you asking for a description about you, a poem, a story, or something else? Let me know!`},
+                {role: 'user', content: "Write an adventrous story on me."}
             ]
         }
     )
